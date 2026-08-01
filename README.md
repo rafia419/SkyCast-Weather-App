@@ -220,7 +220,7 @@ https://openweathermap.org/api
 
 # 🌍 Live Demo
 
-🚀 [Coming Soon...](https://rafia419.github.io/SkyCast-Weather-App/)
+🚀 [(https://rafia419.github.io/SkyCast-Weather-App/)](https://rafia419.github.io/SkyCast-Weather-App/)
 
 ---
 
