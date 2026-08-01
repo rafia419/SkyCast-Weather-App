@@ -191,7 +191,7 @@ SkyCast
 Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/SkyCast-Weather-App.git
+git clone https://github.com/rafia419/SkyCast-Weather-App.git
 ```
 
 Open the project folder.
@@ -220,7 +220,7 @@ https://openweathermap.org/api
 
 # 🌍 Live Demo
 
-🚀 Coming Soon...
+🚀 [Coming Soon...](https://rafia419.github.io/SkyCast-Weather-App/)
 
 ---
 
@@ -241,7 +241,8 @@ https://openweathermap.org/api
 
 **Mst. Rafia Khatun**
 
-🎓 Department of Computer Science & Engineering
+🎓 Department of Computer Science & Engineering.
+
 💻 Passionate about Web Development, Machine Learning, and Software Engineering.
 
 ---
